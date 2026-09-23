@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-spain-open-data"
+version = "0.1.0"
+description = "MCP server that gives LLMs typed tools over Spanish public statistics (INE) and the datos.gob.es open-data catalogue."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Luis Lara" }]
+keywords = ["mcp", "model-context-protocol", "llm", "ine", "open-data", "spain", "statistics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "mcp>=2.2,<3",
+    "httpx>=0.27,<1",
+    "pydantic>=2.7,<3",
+    "pandas>=2.2",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "respx>=0.21",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+mcp-spain-open-data = "mcp_spain_open_data.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_spain_open_data"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "live: hits the real INE / datos.gob.es APIs (skipped unless RUN_LIVE_TESTS=1)",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # Spanish text legitimately contains accented / ambiguous chars
