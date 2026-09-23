@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: uv sync --frozen --extra dev
+      - name: Ruff (lint)
+        run: uv run --frozen ruff check .
+      - name: Ruff (format)
+        run: uv run --frozen ruff format --check .
+      - name: Pytest (offline, recorded fixtures)
+        run: uv run --frozen pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t mcp-spain-open-data:ci .
+      - name: Smoke test (server starts and lists its tools over Streamable HTTP)
+        run: |
+          docker run -d --name mcp -p 8000:8000 mcp-spain-open-data:ci
+          for i in $(seq 1 30); do
+            body=$(curl -s -X POST http://127.0.0.1:8000/mcp \
+              -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+              -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}') && [ -n "$body" ] && break
+            sleep 1
+          done
+          docker logs mcp
+          echo "$body" | head -c 300; echo
+          echo "$body" | grep -q '"analyze_series"'
