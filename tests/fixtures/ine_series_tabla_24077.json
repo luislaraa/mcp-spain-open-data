@@ -1,0 +1,14 @@
+[
+ {
+  "Id": 290751,
+  "COD": "IPC290751",
+  "FK_Operacion": 25,
+  "Nombre": "Nacional. Índice general. Índice. ",
+  "Decimales": 3,
+  "FK_Periodicidad": 1,
+  "FK_Publicacion": 8,
+  "FK_Clasificacion": 120,
+  "FK_Escala": 1,
+  "FK_Unidad": 133
+ }
+]

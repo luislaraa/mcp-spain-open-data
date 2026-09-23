@@ -1,0 +1,1307 @@
+{
+ "COD": "IPC290751",
+ "Nombre": "Nacional. Índice general. Índice. ",
+ "Unidad": {
+  "Id": 133,
+  "Nombre": "Índice",
+  "Codigo": null,
+  "Abrev": null
+ },
+ "Escala": {
+  "Id": 1,
+  "Nombre": " ",
+  "Factor": "1E0",
+  "Codigo": null,
+  "Abrev": null
+ },
+ "Data": [
+  {
+   "Fecha": 1640991600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 1,
+    "Valor": 1,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "01",
+    "Nombre": "M01",
+    "Nombre_largo": "Enero"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M01",
+   "CodigoPeriodo": "202201",
+   "Valor": 87.46,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1643670000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 2,
+    "Valor": 2,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "2",
+    "Codigo": "02",
+    "Nombre": "M02",
+    "Nombre_largo": "Febrero"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M02",
+   "CodigoPeriodo": "202202",
+   "Valor": 88.167,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1646089200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 3,
+    "Valor": 3,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "3",
+    "Codigo": "03",
+    "Nombre": "M03",
+    "Nombre_largo": "Marzo"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M03",
+   "CodigoPeriodo": "202203",
+   "Valor": 90.837,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1648764000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 4,
+    "Valor": 4,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "04",
+    "Nombre": "M04",
+    "Nombre_largo": "Abril"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M04",
+   "CodigoPeriodo": "202204",
+   "Valor": 90.676,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1651356000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 5,
+    "Valor": 5,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "5",
+    "Codigo": "05",
+    "Nombre": "M05",
+    "Nombre_largo": "Mayo"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M05",
+   "CodigoPeriodo": "202205",
+   "Valor": 91.426,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1654034400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 6,
+    "Valor": 6,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "6",
+    "Codigo": "06",
+    "Nombre": "M06",
+    "Nombre_largo": "Junio"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M06",
+   "CodigoPeriodo": "202206",
+   "Valor": 93.118,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1656626400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 7,
+    "Valor": 7,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "07",
+    "Nombre": "M07",
+    "Nombre_largo": "Julio"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M07",
+   "CodigoPeriodo": "202207",
+   "Valor": 92.881,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1659304800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 8,
+    "Valor": 8,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "8",
+    "Codigo": "08",
+    "Nombre": "M08",
+    "Nombre_largo": "Agosto"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M08",
+   "CodigoPeriodo": "202208",
+   "Valor": 93.117,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1661983200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 9,
+    "Valor": 9,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "9",
+    "Codigo": "09",
+    "Nombre": "M09",
+    "Nombre_largo": "Septiembre"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M09",
+   "CodigoPeriodo": "202209",
+   "Valor": 92.47,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1664575200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 10,
+    "Valor": 10,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "10",
+    "Codigo": "10",
+    "Nombre": "M10",
+    "Nombre_largo": "Octubre"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M10",
+   "CodigoPeriodo": "202210",
+   "Valor": 92.78,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1667257200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 11,
+    "Valor": 11,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "11",
+    "Codigo": "11",
+    "Nombre": "M11",
+    "Nombre_largo": "Noviembre"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M11",
+   "CodigoPeriodo": "202211",
+   "Valor": 92.669,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1669849200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 12,
+    "Valor": 12,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "12",
+    "Codigo": "12",
+    "Nombre": "M12",
+    "Nombre_largo": "Diciembre"
+   },
+   "Anyo": 2022,
+   "NombrePeriodo": "2022M12",
+   "CodigoPeriodo": "202212",
+   "Valor": 92.808,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1672527600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 1,
+    "Valor": 1,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "01",
+    "Nombre": "M01",
+    "Nombre_largo": "Enero"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M01",
+   "CodigoPeriodo": "202301",
+   "Valor": 92.613,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1675206000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 2,
+    "Valor": 2,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "2",
+    "Codigo": "02",
+    "Nombre": "M02",
+    "Nombre_largo": "Febrero"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M02",
+   "CodigoPeriodo": "202302",
+   "Valor": 93.487,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1677625200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 3,
+    "Valor": 3,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "3",
+    "Codigo": "03",
+    "Nombre": "M03",
+    "Nombre_largo": "Marzo"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M03",
+   "CodigoPeriodo": "202303",
+   "Valor": 93.831,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1680300000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 4,
+    "Valor": 4,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "04",
+    "Nombre": "M04",
+    "Nombre_largo": "Abril"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M04",
+   "CodigoPeriodo": "202304",
+   "Valor": 94.39,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1682892000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 5,
+    "Valor": 5,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "5",
+    "Codigo": "05",
+    "Nombre": "M05",
+    "Nombre_largo": "Mayo"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M05",
+   "CodigoPeriodo": "202305",
+   "Valor": 94.345,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1685570400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 6,
+    "Valor": 6,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "6",
+    "Codigo": "06",
+    "Nombre": "M06",
+    "Nombre_largo": "Junio"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M06",
+   "CodigoPeriodo": "202306",
+   "Valor": 94.881,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1688162400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 7,
+    "Valor": 7,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "07",
+    "Nombre": "M07",
+    "Nombre_largo": "Julio"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M07",
+   "CodigoPeriodo": "202307",
+   "Valor": 95.042,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1690840800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 8,
+    "Valor": 8,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "8",
+    "Codigo": "08",
+    "Nombre": "M08",
+    "Nombre_largo": "Agosto"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M08",
+   "CodigoPeriodo": "202308",
+   "Valor": 95.552,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1693519200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 9,
+    "Valor": 9,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "9",
+    "Codigo": "09",
+    "Nombre": "M09",
+    "Nombre_largo": "Septiembre"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M09",
+   "CodigoPeriodo": "202309",
+   "Valor": 95.721,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1696111200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 10,
+    "Valor": 10,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "10",
+    "Codigo": "10",
+    "Nombre": "M10",
+    "Nombre_largo": "Octubre"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M10",
+   "CodigoPeriodo": "202310",
+   "Valor": 95.998,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1698793200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 11,
+    "Valor": 11,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "11",
+    "Codigo": "11",
+    "Nombre": "M11",
+    "Nombre_largo": "Noviembre"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M11",
+   "CodigoPeriodo": "202311",
+   "Valor": 95.663,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1701385200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 12,
+    "Valor": 12,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "12",
+    "Codigo": "12",
+    "Nombre": "M12",
+    "Nombre_largo": "Diciembre"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023M12",
+   "CodigoPeriodo": "202312",
+   "Valor": 95.687,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1704063600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 1,
+    "Valor": 1,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "01",
+    "Nombre": "M01",
+    "Nombre_largo": "Enero"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M01",
+   "CodigoPeriodo": "202401",
+   "Valor": 95.768,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1706742000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 2,
+    "Valor": 2,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "2",
+    "Codigo": "02",
+    "Nombre": "M02",
+    "Nombre_largo": "Febrero"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M02",
+   "CodigoPeriodo": "202402",
+   "Valor": 96.108,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1709247600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 3,
+    "Valor": 3,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "3",
+    "Codigo": "03",
+    "Nombre": "M03",
+    "Nombre_largo": "Marzo"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M03",
+   "CodigoPeriodo": "202403",
+   "Valor": 96.84,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1711922400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 4,
+    "Valor": 4,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "04",
+    "Nombre": "M04",
+    "Nombre_largo": "Abril"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M04",
+   "CodigoPeriodo": "202404",
+   "Valor": 97.514,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1714514400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 5,
+    "Valor": 5,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "5",
+    "Codigo": "05",
+    "Nombre": "M05",
+    "Nombre_largo": "Mayo"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M05",
+   "CodigoPeriodo": "202405",
+   "Valor": 97.771,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1717192800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 6,
+    "Valor": 6,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "6",
+    "Codigo": "06",
+    "Nombre": "M06",
+    "Nombre_largo": "Junio"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M06",
+   "CodigoPeriodo": "202406",
+   "Valor": 98.139,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1719784800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 7,
+    "Valor": 7,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "07",
+    "Nombre": "M07",
+    "Nombre_largo": "Julio"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M07",
+   "CodigoPeriodo": "202407",
+   "Valor": 97.673,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1722463200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 8,
+    "Valor": 8,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "8",
+    "Codigo": "08",
+    "Nombre": "M08",
+    "Nombre_largo": "Agosto"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M08",
+   "CodigoPeriodo": "202408",
+   "Valor": 97.713,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1725141600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 9,
+    "Valor": 9,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "9",
+    "Codigo": "09",
+    "Nombre": "M09",
+    "Nombre_largo": "Septiembre"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M09",
+   "CodigoPeriodo": "202409",
+   "Valor": 97.123,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1727733600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 10,
+    "Valor": 10,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "10",
+    "Codigo": "10",
+    "Nombre": "M10",
+    "Nombre_largo": "Octubre"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M10",
+   "CodigoPeriodo": "202410",
+   "Valor": 97.729,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1730415600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 11,
+    "Valor": 11,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "11",
+    "Codigo": "11",
+    "Nombre": "M11",
+    "Nombre_largo": "Noviembre"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M11",
+   "CodigoPeriodo": "202411",
+   "Valor": 97.968,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1733007600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 12,
+    "Valor": 12,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "12",
+    "Codigo": "12",
+    "Nombre": "M12",
+    "Nombre_largo": "Diciembre"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024M12",
+   "CodigoPeriodo": "202412",
+   "Valor": 98.411,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1735686000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 1,
+    "Valor": 1,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "01",
+    "Nombre": "M01",
+    "Nombre_largo": "Enero"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M01",
+   "CodigoPeriodo": "202501",
+   "Valor": 98.579,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1738364400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 2,
+    "Valor": 2,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "2",
+    "Codigo": "02",
+    "Nombre": "M02",
+    "Nombre_largo": "Febrero"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M02",
+   "CodigoPeriodo": "202502",
+   "Valor": 98.966,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1740783600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 3,
+    "Valor": 3,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "3",
+    "Codigo": "03",
+    "Nombre": "M03",
+    "Nombre_largo": "Marzo"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M03",
+   "CodigoPeriodo": "202503",
+   "Valor": 99.024,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1743458400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 4,
+    "Valor": 4,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "04",
+    "Nombre": "M04",
+    "Nombre_largo": "Abril"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M04",
+   "CodigoPeriodo": "202504",
+   "Valor": 99.647,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1746050400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 5,
+    "Valor": 5,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "5",
+    "Codigo": "05",
+    "Nombre": "M05",
+    "Nombre_largo": "Mayo"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M05",
+   "CodigoPeriodo": "202505",
+   "Valor": 99.714,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1748728800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 6,
+    "Valor": 6,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "6",
+    "Codigo": "06",
+    "Nombre": "M06",
+    "Nombre_largo": "Junio"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M06",
+   "CodigoPeriodo": "202506",
+   "Valor": 100.382,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1751320800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 7,
+    "Valor": 7,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "07",
+    "Nombre": "M07",
+    "Nombre_largo": "Julio"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M07",
+   "CodigoPeriodo": "202507",
+   "Valor": 100.305,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1753999200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 8,
+    "Valor": 8,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "8",
+    "Codigo": "08",
+    "Nombre": "M08",
+    "Nombre_largo": "Agosto"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M08",
+   "CodigoPeriodo": "202508",
+   "Valor": 100.345,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1756677600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 9,
+    "Valor": 9,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "9",
+    "Codigo": "09",
+    "Nombre": "M09",
+    "Nombre_largo": "Septiembre"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M09",
+   "CodigoPeriodo": "202509",
+   "Valor": 100.059,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1759269600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 10,
+    "Valor": 10,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "10",
+    "Codigo": "10",
+    "Nombre": "M10",
+    "Nombre_largo": "Octubre"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M10",
+   "CodigoPeriodo": "202510",
+   "Valor": 100.748,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1761951600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 11,
+    "Valor": 11,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "11",
+    "Codigo": "11",
+    "Nombre": "M11",
+    "Nombre_largo": "Noviembre"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M11",
+   "CodigoPeriodo": "202511",
+   "Valor": 100.943,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1764543600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 12,
+    "Valor": 12,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "12",
+    "Codigo": "12",
+    "Nombre": "M12",
+    "Nombre_largo": "Diciembre"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025M12",
+   "CodigoPeriodo": "202512",
+   "Valor": 101.289,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1767222000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 1,
+    "Valor": 1,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "01",
+    "Nombre": "M01",
+    "Nombre_largo": "Enero"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M01",
+   "CodigoPeriodo": "202601",
+   "Valor": 100.836,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1769900400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 2,
+    "Valor": 2,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "2",
+    "Codigo": "02",
+    "Nombre": "M02",
+    "Nombre_largo": "Febrero"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M02",
+   "CodigoPeriodo": "202602",
+   "Valor": 101.261,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1772319600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 3,
+    "Valor": 3,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "3",
+    "Codigo": "03",
+    "Nombre": "M03",
+    "Nombre_largo": "Marzo"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M03",
+   "CodigoPeriodo": "202603",
+   "Valor": 102.44,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1774994400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 4,
+    "Valor": 4,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "04",
+    "Nombre": "M04",
+    "Nombre_largo": "Abril"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M04",
+   "CodigoPeriodo": "202604",
+   "Valor": 102.883,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1777586400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 5,
+    "Valor": 5,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "5",
+    "Codigo": "05",
+    "Nombre": "M05",
+    "Nombre_largo": "Mayo"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M05",
+   "CodigoPeriodo": "202605",
+   "Valor": 102.951,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1780264800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 6,
+    "Valor": 6,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "6",
+    "Codigo": "06",
+    "Nombre": "M06",
+    "Nombre_largo": "Junio"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M06",
+   "CodigoPeriodo": "202606",
+   "Valor": 103.598,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1782856800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 7,
+    "Valor": 7,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "07",
+    "Nombre": "M07",
+    "Nombre_largo": "Julio"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M07",
+   "CodigoPeriodo": "202607",
+   "Valor": 103.899,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1785535200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 8,
+    "Valor": 8,
+    "FK_Periodicidad": 1,
+    "Dia_inicio": "1",
+    "Mes_inicio": "8",
+    "Codigo": "08",
+    "Nombre": "M08",
+    "Nombre_largo": "Agosto"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026M08",
+   "CodigoPeriodo": "202608",
+   "Valor": 104.638,
+   "Secreto": false
+  }
+ ]
+}

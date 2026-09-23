@@ -1,0 +1,295 @@
+{
+ "COD": "EPA452434",
+ "Nombre": "Tasa de paro de la población. Ambos sexos. Total Nacional. Total. ",
+ "Unidad": {
+  "Id": 135,
+  "Nombre": "Tasas",
+  "Codigo": null,
+  "Abrev": null
+ },
+ "Escala": {
+  "Id": 1,
+  "Nombre": " ",
+  "Factor": "1E0",
+  "Codigo": null,
+  "Abrev": null
+ },
+ "Data": [
+  {
+   "Fecha": 1688162400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 21,
+    "Valor": 3,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "III",
+    "Nombre": "T3",
+    "Nombre_largo": "Trimestre 3/"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023T3",
+   "CodigoPeriodo": "2023III",
+   "Valor": 11.89,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1696111200000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 22,
+    "Valor": 4,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "10",
+    "Codigo": "IV",
+    "Nombre": "T4",
+    "Nombre_largo": "Trimestre 4/"
+   },
+   "Anyo": 2023,
+   "NombrePeriodo": "2023T4",
+   "CodigoPeriodo": "2023IV",
+   "Valor": 11.8,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1704063600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 19,
+    "Valor": 1,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "I",
+    "Nombre": "T1",
+    "Nombre_largo": "Trimestre 1/"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024T1",
+   "CodigoPeriodo": "2024I",
+   "Valor": 12.29,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1711922400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 20,
+    "Valor": 2,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "II",
+    "Nombre": "T2",
+    "Nombre_largo": "Trimestre 2/"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024T2",
+   "CodigoPeriodo": "2024II",
+   "Valor": 11.27,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1719784800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 21,
+    "Valor": 3,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "III",
+    "Nombre": "T3",
+    "Nombre_largo": "Trimestre 3/"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024T3",
+   "CodigoPeriodo": "2024III",
+   "Valor": 11.21,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1727733600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 22,
+    "Valor": 4,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "10",
+    "Codigo": "IV",
+    "Nombre": "T4",
+    "Nombre_largo": "Trimestre 4/"
+   },
+   "Anyo": 2024,
+   "NombrePeriodo": "2024T4",
+   "CodigoPeriodo": "2024IV",
+   "Valor": 10.61,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1735686000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 19,
+    "Valor": 1,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "I",
+    "Nombre": "T1",
+    "Nombre_largo": "Trimestre 1/"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025T1",
+   "CodigoPeriodo": "2025I",
+   "Valor": 11.36,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1743458400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 20,
+    "Valor": 2,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "II",
+    "Nombre": "T2",
+    "Nombre_largo": "Trimestre 2/"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025T2",
+   "CodigoPeriodo": "2025II",
+   "Valor": 10.29,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1751320800000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 21,
+    "Valor": 3,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "7",
+    "Codigo": "III",
+    "Nombre": "T3",
+    "Nombre_largo": "Trimestre 3/"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025T3",
+   "CodigoPeriodo": "2025III",
+   "Valor": 10.45,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1759269600000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 22,
+    "Valor": 4,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "10",
+    "Codigo": "IV",
+    "Nombre": "T4",
+    "Nombre_largo": "Trimestre 4/"
+   },
+   "Anyo": 2025,
+   "NombrePeriodo": "2025T4",
+   "CodigoPeriodo": "2025IV",
+   "Valor": 9.93,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1767222000000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 19,
+    "Valor": 1,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "1",
+    "Codigo": "I",
+    "Nombre": "T1",
+    "Nombre_largo": "Trimestre 1/"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026T1",
+   "CodigoPeriodo": "2026I",
+   "Valor": 10.83,
+   "Secreto": false
+  },
+  {
+   "Fecha": 1774994400000,
+   "TipoDato": {
+    "Id": 1,
+    "Nombre": "Definitivo",
+    "Codigo": "D"
+   },
+   "Periodo": {
+    "Id": 20,
+    "Valor": 2,
+    "FK_Periodicidad": 3,
+    "Dia_inicio": "1",
+    "Mes_inicio": "4",
+    "Codigo": "II",
+    "Nombre": "T2",
+    "Nombre_largo": "Trimestre 2/"
+   },
+   "Anyo": 2026,
+   "NombrePeriodo": "2026T2",
+   "CodigoPeriodo": "2026II",
+   "Valor": 9.87,
+   "Secreto": false
+  }
+ ]
+}

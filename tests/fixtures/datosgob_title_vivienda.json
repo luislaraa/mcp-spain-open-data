@@ -1,0 +1,249 @@
+{
+ "format": "linked-data-api",
+ "version": "0.2",
+ "result": {
+  "_about": "http://datos.gob.es/apidata/catalog/dataset/title/vivienda.json?_pageSize=3&_page=0",
+  "definition": "http://datos.gob.es/apidata/catalog/meta/dataset/title/_varTitle.json",
+  "extendedMetadataVersion": "http://datos.gob.es/apidata/catalog/dataset/title/vivienda.json?_pageSize=3&_page=0&_metadata=all",
+  "first": "http://datos.gob.es/apidata/catalog/dataset/title/vivienda.json?_page=0",
+  "isPartOf": {
+   "_about": "http://datos.gob.es/apidata/catalog/dataset/title/vivienda.json",
+   "definition": "http://datos.gob.es/apidata/catalog/meta/dataset/title/_varTitle.json",
+   "hasPart": "http://datos.gob.es/apidata/catalog/dataset/title/vivienda.json?_pageSize=3&_page=0",
+   "type": "http://purl.org/linked-data/api/vocab#ListEndpoint"
+  },
+  "items": [
+   {
+    "_about": "https://datos.gob.es/catalogo/l01281317-numero-de-viviendas-segun-tamano-en-municipio-distritos-y-secciones",
+    "accrualPeriodicity": "http://publications.europa.eu/resource/authority/frequency/AS_NEEDED",
+    "description": [
+     {
+      "_value": "Datos del Censo de Población y Viviendas que recogen el número de viviendas en San Lorenzo de El Escorial clasificadas según su tamaño (superficie útil), desagregadas por niveles territoriales: municipio, distritos y secciones censales.",
+      "_lang": "es"
+     }
+    ],
+    "distribution": [
+     {
+      "_about": "https://datos.gob.es/catalogo/l01281317-numero-de-viviendas-segun-tamano-en-municipio-distritos-y-secciones/resource/74386166-356b-466d-a22c-186d50b8d87a",
+      "accessURL": "https://datosabiertos.aytosanlorenzo.es/dataset/172ca7e4-1e86-4b96-9096-ee0f3ca0e28b/resource/1a87906e-8a00-431c-8e35-06198ea7b257/download/2021-numero-de-viviendas.csv",
+      "byteSize": 960,
+      "format": "http://publications.europa.eu/resource/authority/file-type/CSV",
+      "title": [
+       {
+        "_value": "2021 Número de viviendas",
+        "_lang": "es"
+       }
+      ],
+      "type": "http://www.w3.org/ns/dcat#Distribution"
+     },
+     {
+      "_about": "https://datos.gob.es/catalogo/l01281317-numero-de-viviendas-segun-tamano-en-municipio-distritos-y-secciones/resource/98a9777a-d847-4aff-aa43-eefae8daf46b",
+      "accessURL": "https://datosabiertos.aytosanlorenzo.es/dataset/172ca7e4-1e86-4b96-9096-ee0f3ca0e28b/resource/d0ab2061-d75e-464c-97ed-ed8ce635bfe9/download/2021-numero-de-viviendas.xlsx",
+      "byteSize": 18452,
+      "format": "http://publications.europa.eu/resource/authority/file-type/XLSX",
+      "title": [
+       {
+        "_value": "2021 Número de viviendas",
+        "_lang": "es"
+       }
+      ],
+      "type": "http://www.w3.org/ns/dcat#Distribution"
+     }
+    ],
+    "identifier": "172ca7e4-1e86-4b96-9096-ee0f3ca0e28b",
+    "issued": "lun, 22 dic 2025 15:30:56 GMT+0000",
+    "keyword": [
+     {
+      "_value": "censo",
+      "_lang": "es"
+     },
+     {
+      "_value": "distritos",
+      "_lang": "es"
+     },
+     {
+      "_value": "secciones censales",
+      "_lang": "es"
+     },
+     {
+      "_value": "superficie",
+      "_lang": "es"
+     },
+     {
+      "_value": "tamaño",
+      "_lang": "es"
+     },
+     {
+      "_value": "viviendas",
+      "_lang": "es"
+     }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "modified": "mar, 13 ene 2026 13:56:59 GMT+0000",
+    "publisher": "http://datos.gob.es/recurso/sector-publico/org/Organismo/L01281317",
+    "spatial": "http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Madrid",
+    "temporal": [
+     "https://datosabiertos.aytosanlorenzo.es/bnode/N60a4f59dfc7f42be92a9fae7412177ad",
+     "https://datosabiertos.aytosanlorenzo.es/bnode/N7e8cbd2a3b984d7593b2bb0abc635369"
+    ],
+    "theme": "http://datos.gob.es/kos/sector-publico/sector/vivienda",
+    "title": [
+     {
+      "_value": "Número de viviendas según tamaño en municipio, distritos y secciones",
+      "_lang": "es"
+     }
+    ],
+    "type": "http://www.w3.org/ns/dcat#Dataset"
+   },
+   {
+    "_about": "https://datos.gob.es/catalogo/l01281317-antiguedad-de-la-vivienda-segun-superficie-en-municipio-distritos-y-secciones",
+    "accrualPeriodicity": "http://publications.europa.eu/resource/authority/frequency/ANNUAL",
+    "description": [
+     {
+      "_value": "Datos sobre la antigüedad de las viviendas en San Lorenzo de El Escorial, clasificados según superficie y desagregados por municipio, distritos y secciones censales. Información basada en el Censo de Población y Viviendas.",
+      "_lang": "es"
+     }
+    ],
+    "distribution": [
+     {
+      "_about": "https://datos.gob.es/catalogo/l01281317-antiguedad-de-la-vivienda-segun-superficie-en-municipio-distritos-y-secciones/resource/38cc731d-4396-4a3e-9874-ae4f117803ea",
+      "accessURL": "https://datosabiertos.aytosanlorenzo.es/dataset/b22e0c23-ba84-432a-a9b4-2803d7c040ec/resource/457238c9-7900-4f05-b457-01bf62260598/download/2021-antiguedad-de-la-vivienda.xlsx",
+      "byteSize": 18536,
+      "format": "http://publications.europa.eu/resource/authority/file-type/XLSX",
+      "title": [
+       {
+        "_value": "2021 Antiguedad de la vivienda",
+        "_lang": "es"
+       }
+      ],
+      "type": "http://www.w3.org/ns/dcat#Distribution"
+     },
+     {
+      "_about": "https://datos.gob.es/catalogo/l01281317-antiguedad-de-la-vivienda-segun-superficie-en-municipio-distritos-y-secciones/resource/4b55cd6c-fe6e-45fa-aa68-0548db0cfe6f",
+      "accessURL": "https://datosabiertos.aytosanlorenzo.es/dataset/b22e0c23-ba84-432a-a9b4-2803d7c040ec/resource/6a5b9acc-4e51-4364-93b8-4f6832a160e3/download/antiguedad-de-la-vivienda-segun-superficie-en-municiupio-distritos-y-secciones-2021.csv",
+      "byteSize": 1305,
+      "format": "http://publications.europa.eu/resource/authority/file-type/CSV",
+      "title": [
+       {
+        "_value": "2021 Antigüedad de la vivienda",
+        "_lang": "es"
+       }
+      ],
+      "type": "http://www.w3.org/ns/dcat#Distribution"
+     }
+    ],
+    "identifier": "b22e0c23-ba84-432a-a9b4-2803d7c040ec",
+    "issued": "lun, 22 dic 2025 15:26:06 GMT+0000",
+    "keyword": [
+     {
+      "_value": "antigüedad",
+      "_lang": "es"
+     },
+     {
+      "_value": "censo",
+      "_lang": "es"
+     },
+     {
+      "_value": "distritos",
+      "_lang": "es"
+     },
+     {
+      "_value": "secciones censales",
+      "_lang": "es"
+     },
+     {
+      "_value": "superficie",
+      "_lang": "es"
+     },
+     {
+      "_value": "vivienda",
+      "_lang": "es"
+     }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "modified": "mar, 13 ene 2026 13:58:36 GMT+0000",
+    "publisher": "http://datos.gob.es/recurso/sector-publico/org/Organismo/L01281317",
+    "spatial": "http://datos.gob.es/recurso/sector-publico/territorio/Provincia/Madrid",
+    "temporal": [
+     "https://datosabiertos.aytosanlorenzo.es/bnode/N133ec391ecaa46b892a6a3a970307a8c",
+     "https://datosabiertos.aytosanlorenzo.es/bnode/N17ac43d7a7a14daf9df7955f0c4b57fa"
+    ],
+    "theme": "http://datos.gob.es/kos/sector-publico/sector/vivienda",
+    "title": [
+     {
+      "_value": "Antigüedad de la vivienda según superficie en municipio, distritos y secciones",
+      "_lang": "es"
+     }
+    ],
+    "type": "http://www.w3.org/ns/dcat#Dataset"
+   },
+   {
+    "_about": "https://datos.gob.es/catalogo/a02002834-edificios-superficie-y-viviendas-segun-tipo-de-obra-municipios-de-aragon",
+    "description": [
+     {
+      "_value": "Explotación, elaboración y difusión de los datos para Aragón de las licencias municipales para la construcción de edificios que desarrollados por el Ministerio de Fomento.",
+      "_lang": "es"
+     }
+    ],
+    "distribution": {
+     "_about": "https://datos.gob.es/catalogo/a02002834-edificios-superficie-y-viviendas-segun-tipo-de-obra-municipios-de-aragon/resource/6dcec861-47ce-4526-b0c0-369bf068bb63",
+     "accessURL": "https://bi.aragon.es/analytics_pub/saw.dll?Go&path=/shared/IAEST-PUBLICA/MENUWEB/Economia/0803/08030302TM&Action=Navigate&Options=df",
+     "format": {
+      "_about": "https://datos.gob.es/catalogo/a02002834-edificios-superficie-y-viviendas-segun-tipo-de-obra-municipios-de-aragon/resource/6dcec861-47ce-4526-b0c0-369bf068bb63/format",
+      "type": "http://purl.org/dc/terms/IMT",
+      "value": "application/vnd.ms-excel"
+     },
+     "identifier": "https://bi.aragon.es/analytics_pub/saw.dll?Go&path=/shared/IAEST-PUBLICA/MENUWEB/Economia/0803/08030302TM&Action=Navigate&Options=df",
+     "title": [
+      {
+       "_value": "Edificios, superficie y viviendas según tipo de obra. Municipios de Aragón. - XLS",
+       "_lang": "es"
+      }
+     ],
+     "type": "http://www.w3.org/ns/dcat#Distribution"
+    },
+    "identifier": "https://opendata.aragon.es/datos/catalogo/dataset/edificios-superficie-y-viviendas-segun-tipo-de-obra-municipios-de-aragon",
+    "issued": "mié, 19 mar 2025 23:00:00 GMT+0000",
+    "keyword": [
+     {
+      "_value": "Construcción",
+      "_lang": "es"
+     },
+     {
+      "_value": "Dato estadístico",
+      "_lang": "es"
+     },
+     {
+      "_value": "Edificios",
+      "_lang": "es"
+     },
+     {
+      "_value": "Superficie",
+      "_lang": "es"
+     },
+     {
+      "_value": "Vivienda",
+      "_lang": "es"
+     }
+    ],
+    "language": "http://publications.europa.eu/resource/authority/language/SPA",
+    "modified": "vie, 04 sep 2026 22:00:00 GMT+0000",
+    "publisher": "http://datos.gob.es/recurso/sector-publico/org/Organismo/A02002834",
+    "spatial": "http://datos.gob.es/recurso/sector-publico/territorio/Autonomia/Aragon",
+    "theme": "http://datos.gob.es/kos/sector-publico/sector/vivienda",
+    "title": [
+     {
+      "_value": "Edificios, superficie y viviendas según tipo de obra. Municipios de Aragón",
+      "_lang": "es"
+     }
+    ],
+    "type": "http://www.w3.org/ns/dcat#Dataset"
+   }
+  ],
+  "itemsPerPage": 3,
+  "next": "http://datos.gob.es/apidata/catalog/dataset/title/vivienda.json?_page=1",
+  "page": 0,
+  "startIndex": 1,
+  "type": "http://purl.org/linked-data/api/vocab#Page"
+ }
+}
